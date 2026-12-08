@@ -1,2 +1,32 @@
-# HR-Analytics-Dashboard
-Interactive HR Analytics Dashboard built using Microsoft Power BI to analyze employee data, workforce distribution, recruitment trends, employee performance, and satisfaction. Provides valuable HR insights through interactive visualizations, KPIs, and filters to support data-driven decision-making.
+# HR Analytics Dashboard
+## Project Overview
+An interactive HR Analytics Dashboard developed using Microsoft Power BI to analyze employee data and generate meaningful business insights.
+
+## Key Features
+- Employee Headcount Analysis
+- Active and Terminated Employees
+- Department-wise Employee Analysis
+- Gender Diversity Analysis
+- Recruitment Source Analysis
+- Employee Performance Analysis
+- Employee Satisfaction Analysis
+- Interactive Filters and KPIs
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+- Data Analytics
+
+## Project File
+`ranning.pbix`
+
+## Project Objective
+To analyze HR data, identify workforce trends, and support data-driven HR decision-making.
+
+## Author
+Rinku Joshi
+
+## Note
+This is a portfolio demonstration project. Use only sample or anonymized data.
